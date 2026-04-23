@@ -3,7 +3,7 @@ import type { NextConfig } from 'next'
 // ── GITHUB PAGES CONFIG ───────────────────────────────────────────────────────
 // repo name = jorabek-agency → site at https://ArPicasso.github.io/jorabek-agency/
 // Change REPO_NAME if you rename the repo
-const REPO_NAME = 'jorabek-agency'
+const REPO_NAME = 'our-agency'
 const isProd = process.env.NODE_ENV === 'production'
 
 const nextConfig: NextConfig = {
